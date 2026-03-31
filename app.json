@@ -3,7 +3,7 @@
     "name": "photo",
     "slug": "photo",
     "version": "1.0.0",
-    "scheme": "photo-app-scheme",  // <--- 加上這一行
+    "scheme": "photo-app-scheme",  
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
